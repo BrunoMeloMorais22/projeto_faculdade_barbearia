@@ -60,10 +60,6 @@ Este projeto tem como objetivo praticar conceitos de:
 
 php -S localhost:8000
 
-4. Acesse no navegador:
-
-http://localhost:8000
-
 ## Observações
 
 * O sistema não utiliza banco de dados
